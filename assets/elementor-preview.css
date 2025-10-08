@@ -1,0 +1,70 @@
+/* Elementor Preview CSS for React WordPress Integration */
+
+/* Preview Mode Styles */
+.elementor-editor .react-app-container {
+    border: 2px dashed #007cba;
+    background: #f8f9fa;
+    position: relative;
+}
+
+.elementor-editor .react-app-container::before {
+    content: "React App Preview";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #007cba;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+.elementor-editor .react-loading {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.elementor-editor .react-loading::before {
+    content: "Loading React App...";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 123, 186, 0.9);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Preview Button Styles */
+.elementor-editor .react-app-wrapper button {
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+.elementor-editor .react-app-wrapper button::after {
+    content: " (Preview)";
+    font-size: 10px;
+    color: #666;
+}
+
+/* Preview Header */
+.elementor-editor .react-app-wrapper header {
+    border: 2px solid #007cba;
+    background: rgba(0, 123, 186, 0.1);
+}
+
+/* Preview Sections */
+.elementor-editor .react-app-wrapper section {
+    border: 1px solid #ddd;
+    background: rgba(248, 249, 250, 0.5);
+}
+
+/* Preview Footer */
+.elementor-editor .react-app-wrapper footer {
+    border: 2px solid #333;
+    background: rgba(51, 51, 51, 0.1);
+}
